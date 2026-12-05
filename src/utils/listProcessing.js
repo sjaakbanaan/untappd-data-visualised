@@ -44,7 +44,7 @@ export const processTopBeers = (beerData, scoreType, count = 10, order = 'desc')
 export const processTaggedFriends = (beerData) => {
   const suffix = ' times';
   const onEmpty =
-    'No friends to display, are these checkins from before the launch of the "Tagged Friends" feature in 2017?';
+    'No friends to display, are these check-ins from before the launch of the "Tagged Friends" feature in 2017?';
 
   const allItemsArr = beerData.flatMap((item) =>
     item.tagged_friends

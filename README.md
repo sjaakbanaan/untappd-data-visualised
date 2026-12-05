@@ -11,7 +11,7 @@ Tappd is designed to visualize Untappd data in various formats, such as charts, 
 ## Prerequisites
 
 - An export of your data from Untappd as JSON. If you're an Untappd Insider, you can get it [here](https://untappd.com/user/xxxx/beers). If you're not, you can use [Untappd Scraper XL](https://github.com/sjaakbanaan/untappd-scraper-xl) and follow the installation steps to create an export yourself.
-- Optional: to see a world map with your checkins and check-in venues, a [MapBox API key](https://account.mapbox.com/). It's free, you should be able to skip the setting up your payment card somehow.
+- Optional: to see a world map with your check-ins and check-in venues, a [MapBox API key](https://account.mapbox.com/). It's free, you should be able to skip the setting up your payment card somehow.
 - Optional: To use the AI analyzer, a [Gemini API key](<[https://account.mapbox.com/](https://ai.google.dev/gemini-api/docs/api-key)>). Also free.
 - for local development: **Node.js**: and preferably **Yarn**.
 
@@ -19,21 +19,21 @@ Tappd is designed to visualize Untappd data in various formats, such as charts, 
 
 Go to [tappd.online](https:///tappd.online), create an account and upload your export. Set a date range, and start filtering. For example filter by brewery name/city/country or venue name/city/country.
 After setting filters, the following lists are presented in either a chart or list:
-| Category         | Subcategory   | Items                                                                                                     |
-| ---------------- | ------------- | --------------------------------------------------------------------------------------------------------- |
-| **Beer**         | Top lists     | Top beers (rated / most drank / strongest), Top beer styles, Top flavor combinations / flavor profiles    |
-|                  | Analysis      | Beer type appreciation list, Beer types by rating                                                         |
-|                  | Filters       | Filter by beer type                                                                                       |
-| **Breweries**    | Top lists     | Top breweries, Top brewery countries, Top brewery cities                                                  |
-|                  | Analysis      | Breweries by rating                                                                                       |
-|                  | Filters       | Filter by breweries, Filter by brewery countries, Filter by brewery cities                                |
-| **Venues**       | Top lists     | Top venues, Top venue countries, Top venue cities, Top venues purchased                                   |
-|                  | Filters       | Filter by venues drank at, Filter by countries drank at, Filter by cities drank at                        |
-| **Social**       | Interaction   | Tagged friends, Filter by tagged friends, Top toasts, Top comments                                        |
-| **Maps**         | Visualization | Show check-ins on a map, Map displaying venues checked-in, Map displaying brewery countries               |
-| **Statistics**   | Frequency     | Beer ABV distribution, Rating score distribution, Serving type distribution, Beers per day / month / year |
-|                  | General       | Cumulative beer count (year), Basic statistics                                                            |
-| **Achievements** | Overview      | Badges overview                                                                                           |
+| Category         | Subcategory   | Items                                                                                                         |
+| ---------------- | ------------- | ------------------------------------------------------------------------------------------------------------- |
+| **Beer**         | Top lists     | Top beers (rated / most drank / strongest), Top beer styles, Top flavor combinations / flavor profiles        |
+|                  | Analysis      | Beer type appreciation list, Beer types by rating                                                             |
+|                  | Filters       | Filter by beer type                                                                                           |
+| **Breweries**    | Top lists     | Top breweries, Top brewery countries, Top brewery cities                                                      |
+|                  | Analysis      | Breweries by rating                                                                                           |
+|                  | Filters       | Filter by breweries, Filter by brewery countries, Filter by brewery cities                                    |
+| **Venues**       | Top lists     | Top venues, Top venue countries, Top venue cities, Top venues purchased                                       |
+|                  | Filters       | Filter by venues drank at, Filter by countries drank at, Filter by cities drank at                            |
+| **Social**       | Interaction   | Tagged friends, Filter by tagged friends, Top toasts, Top comments                                            |
+| **Maps**         | Visualization | Show check-ins on a map, Map displaying venues checked-in, Map displaying brewery countries                   |
+| **Statistics**   | Frequency     | Beer ABV distribution, Rating score distribution, Serving type distribution, Check-ins per day / month / year |
+|                  | General       | Cumulative check-ins (year), Basic statistics                                                                 |
+| **Achievements** | Overview      | Badges overview                                                                                               |
 
 ## Screenshots
 

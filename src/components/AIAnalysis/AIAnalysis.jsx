@@ -183,7 +183,7 @@ const AIAnalysis = ({
                       : 'border-yellow-500 bg-yellow-500 text-black'
                   }`}
               >
-                {isLoading ? 'Analyzing...' : 'Analyze My Checkins'}
+                {isLoading ? 'Analyzing...' : 'Analyze My Check-ins'}
               </button>
             </div>
           )}

@@ -108,7 +108,7 @@ export const buildAnalysisPrompt = (analysisData, beerData, formatWrappdDates) =
     - Countries (where the beers were drunk): ${analysisData.countries
       .map(
         ({ name, beers, days }) =>
-          `${name} (${beers} ${beers === 1 ? 'beer' : 'beers'} over ${days} ${days === 1 ? 'day' : 'days'})`
+          `${name} (${beers} ${beers === 1 ? 'check-in' : 'check-ins'} over ${days} ${days === 1 ? 'day' : 'days'})`
       )
       .join(', ')}
     - Date range: ${analysisData.dateRange.first} to ${analysisData.dateRange.last}
@@ -117,7 +117,10 @@ export const buildAnalysisPrompt = (analysisData, beerData, formatWrappdDates) =
     ${Object.entries(analysisData.favoriteBreweries)
       .sort(([, a], [, b]) => b.count - a.count)
       .slice(0, beerData.length > 10 ? 10 : beerData.length)
-      .map(([brewery, data]) => `${brewery} (${data.count} beers, ${data.country})`)
+      .map(
+        ([brewery, data]) =>
+          `${brewery} (${data.count} ${data.count === 1 ? 'check-in' : 'check-ins'}, ${data.country})`
+      )
       .join(', ')}
 
     Favorite Venues:

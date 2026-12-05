@@ -12,7 +12,7 @@ const DashboardNav = ({ activeSection, setActiveSection }) => {
   const sections = [
     { key: 'stats', label: 'Stats', icon: 'STATS' },
     { key: 'charts', label: 'Charts', icon: 'CHART' },
-    { key: 'checkins', label: 'Checkins', icon: 'UNTAPPD' },
+    { key: 'checkins', label: 'Check-ins', icon: 'UNTAPPD' },
   ];
   if (geminiApiKey) {
     sections.push({ key: 'ai', label: 'AI', icon: 'AI' });

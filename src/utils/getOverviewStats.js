@@ -48,7 +48,7 @@ export const getOverviewStats = (
 
   const stats = [
     {
-      key: 'Total beers',
+      key: 'Total check-ins',
       value: filteredData.length,
       suffix: `${(filteredData.length / totalDays).toFixed(2)} per day`,
     },
@@ -75,12 +75,12 @@ export const getOverviewStats = (
       key: 'Venues drank at',
       short_key: 'Venues',
       value: totalVenues,
-      suffix: `${(totalVenues / filteredData.length).toFixed(2)} per checkin`,
+      suffix: `${(totalVenues / filteredData.length).toFixed(2)} per check-in`,
     },
     {
       key: 'Venues purchased',
       value: totalVenuesPurchased,
-      suffix: `${(totalVenuesPurchased / filteredData.length).toFixed(2)} per checkin`,
+      suffix: `${(totalVenuesPurchased / filteredData.length).toFixed(2)} per check-in`,
     },
     {
       key: 'Cities drank in',
@@ -97,17 +97,17 @@ export const getOverviewStats = (
     {
       key: 'Photos added',
       value: totalPhotos,
-      suffix: `${(totalPhotos / filteredData.length).toFixed(2)} per checkin`,
+      suffix: `${(totalPhotos / filteredData.length).toFixed(2)} per check-in`,
     },
     {
       key: 'Toasts received',
       value: totalToasts,
-      suffix: `${(totalToasts / filteredData.length).toFixed(2)} per checkin`,
+      suffix: `${(totalToasts / filteredData.length).toFixed(2)} per check-in`,
     },
     {
       key: 'Comments received',
       value: totalComments,
-      suffix: `${(totalComments / filteredData.length).toFixed(2)} per checkin`,
+      suffix: `${(totalComments / filteredData.length).toFixed(2)} per check-in`,
     },
     {
       key: 'Total unique friends',

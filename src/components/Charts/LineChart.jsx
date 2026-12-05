@@ -78,7 +78,7 @@ const LineChart = ({ beerData }) => {
     labels,
     datasets: [
       {
-        label: 'Beers',
+        label: 'Check-ins',
         data: cumulativeByYear,
         borderColor: '#fdba11',
         backgroundColor: '#fdba11',
@@ -91,7 +91,7 @@ const LineChart = ({ beerData }) => {
 
   return (
     <div className="lg:col-span-2">
-      <h2 className="mb-6 text-xl font-semibold">Cumulative beer count (year)</h2>
+      <h2 className="mb-6 text-xl font-semibold">Cumulative check-ins (year)</h2>
       <Line options={options} data={data} />
     </div>
   );

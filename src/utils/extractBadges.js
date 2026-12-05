@@ -1,17 +1,17 @@
 /**
  * extractBadges.js
  *
- * Extracts badge information from an array of scraperxl checkin objects.
+ * Extracts badge information from an array of scraperxl check-in objects.
  *
- * Each checkin may have a `badges` array with items shaped as:
+ * Each check-in may have a `badges` array with items shaped as:
  *   { name: "Belgian Holiday (Level 41)", text: "...", image_url: "..." }
  *
  * This function:
- *  1. Collects all badges across all checkins
+ *  1. Collects all badges across all check-ins
  *  2. For each unique badge base-name, keeps only the entry with the highest level
  *  3. Sorts the result: levelled badges descending by level, then levelless badges after
  *
- * @param  {Array} checkins  Raw scraperxl checkin objects
+ * @param  {Array} checkins  Raw scraperxl check-in objects
  * @returns {Array}          Deduplicated badge array, sorted highest level first
  */
 
@@ -31,7 +31,7 @@ export const parseBadgeName = (name) => {
 };
 
 /**
- * @param  {Array} checkins  Raw scraperxl checkin objects
+ * @param  {Array} checkins  Raw scraperxl check-in objects
  * @returns {Array}
  */
 export const extractBadges = (checkins) => {

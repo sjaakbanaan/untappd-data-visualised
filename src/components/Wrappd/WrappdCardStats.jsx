@@ -54,7 +54,7 @@ SectionHeading.propTypes = {
 const WrappdCardStats = ({ stats, dateRange }) => {
   const totalDays = getDateRangeDayCount(dateRange);
 
-  const total = getStat(stats, 'Total beers');
+  const total = getStat(stats, 'Total check-ins');
   const unique = getStat(stats, 'Unique beers');
   const breweries = getStat(stats, 'Total breweries');
   const styles = getStat(stats, 'Beer styles');

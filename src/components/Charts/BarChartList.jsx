@@ -20,25 +20,25 @@ const BarChartList = ({ beerData, filterDateRange }) => {
       trailing_char: '%',
     },
     {
-      title: 'Beers per hour',
-      name: 'beers_per_hour',
+      title: 'Check-ins per hour',
+      name: 'checkins_per_hour',
     },
     {
-      title: 'Beers per day',
-      name: 'beers_per_day',
+      title: 'Check-ins per day',
+      name: 'checkins_per_day',
     },
     {
-      title: 'Beers per month',
-      name: 'beers_per_month',
+      title: 'Check-ins per month',
+      name: 'checkins_per_month',
     },
     {
-      title: 'Beers per month (with year)',
-      name: 'beers_per_month_year',
+      title: 'Check-ins per month (with year)',
+      name: 'checkins_per_month_year',
       oneYearMinimum: true,
     },
     {
-      title: 'Beers per year',
-      name: 'beers_per_year',
+      title: 'Check-ins per year',
+      name: 'checkins_per_year',
       oneYearMinimum: true,
     },
     {

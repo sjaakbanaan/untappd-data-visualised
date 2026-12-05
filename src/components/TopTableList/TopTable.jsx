@@ -53,7 +53,7 @@ const TopTable = ({
     <>
       {dataType == 'topByRating' && (
         <>
-          <NotificationBar text="You can adjust the amount of checkins for this list." />
+          <NotificationBar text="You can adjust the amount of check-ins for this list." />
           <div className="flex items-center justify-between">
             <EntryCounter
               minimumCheckins={minimumCheckins}

@@ -26,8 +26,8 @@ const WrappdLayout = ({
   const hasPhotos = photosList?.items?.filter((i) => i.photo_url).length >= 5;
   const hasMap = venueLocations && venueLocations.length > 0;
 
-  // Total beers used for the hero background decoration
-  const totalBeersStat = stats.find((s) => s.key === 'Total beers');
+  // Total check-ins used for the hero background decoration
+  const totalBeersStat = stats.find((s) => s.key === 'Total check-ins');
   const totalBeers = totalBeersStat?.value ?? '';
 
   // Build the card list dynamically so we can get the right --numcards count

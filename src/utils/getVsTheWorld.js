@@ -1,5 +1,5 @@
 // function that shows an percentage of how many ratings were higher than the global ratings,
-// and how many were lower. It skips  all checkins with a rating_score of 0 or empty.
+// and how many were lower. It skips  all check-ins with a rating_score of 0 or empty.
 
 export const getVsTheWorld = (data) => {
   // Filter out items with rating_score of 0 or empty first

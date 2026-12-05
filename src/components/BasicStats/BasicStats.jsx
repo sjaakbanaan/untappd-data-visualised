@@ -244,12 +244,12 @@ const buildStatsFromComparisonDays = (days, filterDateRange, filterYears = []) =
   );
   const perCheckin = (value) =>
     totals.total > 0
-      ? `${(value / totals.total).toFixed(2)} per checkin`
-      : '0.00 per checkin';
+      ? `${(value / totals.total).toFixed(2)} per check-in`
+      : '0.00 per check-in';
 
   return [
     {
-      key: 'Total beers',
+      key: 'Total check-ins',
       value: totals.total,
       suffix: `${(totals.total / totalDays).toFixed(2)} per day`,
     },

@@ -20,7 +20,7 @@ const WrappdTopStats = ({ title, items, valueKey = 'value', suffix = '' }) => {
                 {item.url ? (
                   <a
                     href={item.url}
-                    title={`See checkin for ${item.name}`}
+                    title={`See check-in for ${item.name}`}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="block truncate hover:text-wrappdYellow hover:underline"

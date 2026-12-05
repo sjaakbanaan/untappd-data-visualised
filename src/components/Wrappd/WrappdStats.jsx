@@ -9,9 +9,12 @@ const WrappdStats = ({ stats, dateRange }) => {
       {stats.length > 0 &&
         stats
           .filter((item) =>
-            ['Total beers', 'Unique beers', 'Beer styles', 'Venues drank at'].includes(
-              item.key
-            )
+            [
+              'Total check-ins',
+              'Unique beers',
+              'Beer styles',
+              'Venues drank at',
+            ].includes(item.key)
           )
           .map(
             (item, i) =>
@@ -28,7 +31,7 @@ const WrappdStats = ({ stats, dateRange }) => {
                     <span className="text-nowrap text-3xl font-bold leading-none text-wrappdYellow  md:text-4xl">
                       {item.value}
                     </span>
-                    {item.key === 'Total beers' && (
+                    {item.key === 'Total check-ins' && (
                       <span className="ml-2 mt-2 flex text-xs leading-none text-gray-400">
                         {(item.value / totalDays).toFixed(2)}
                         <br /> per day

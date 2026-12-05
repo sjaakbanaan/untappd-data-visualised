@@ -6,7 +6,7 @@ import { processTopBeers } from './listProcessing';
 export const useBasicStats = (filteredData, filterDateRange, fullBeerData = null) => {
   const infoToShow = useMemo(
     () => [
-      'Total beers',
+      'Total check-ins',
       'Unique beers',
       'Total breweries',
       'Beer styles',

@@ -36,21 +36,21 @@ const BarChart = ({ beerData, dataType = '', trailingChar = '' }) => {
   const processData = () => {
     let dataList, sortByName, enableClick;
     switch (dataType) {
-      case 'beers_per_year':
+      case 'checkins_per_year':
         dataList = getBarChartYearData(beerData);
         sortByName = true;
         break;
-      case 'beers_per_month':
+      case 'checkins_per_month':
         dataList = getBarChartMonthData(beerData);
         break;
-      case 'beers_per_month_year':
+      case 'checkins_per_month_year':
         dataList = getBarChartMonthData(beerData, true);
         break;
-      case 'beers_per_day':
+      case 'checkins_per_day':
         dataList = getBarChartDayData(beerData);
         enableClick = true;
         break;
-      case 'beers_per_hour':
+      case 'checkins_per_hour':
         dataList = getBarChartHourData(beerData);
         enableClick = true;
         break;
@@ -115,7 +115,7 @@ const BarChart = ({ beerData, dataType = '', trailingChar = '' }) => {
   return (
     <>
       {enableClick && (
-        <NotificationBar text="Click on a bar to see the checkins for that selection." />
+        <NotificationBar text="Click on a bar to see the check-ins for that selection." />
       )}
       <Bar
         ref={chartRef}
